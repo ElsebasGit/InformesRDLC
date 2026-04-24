@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica: Documentación de código con DocFX</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            color: black;
+            line-height: 1.5;
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Estilos para los títulos */
+        h1 {
+            color: #2c3e50; /* Azul oscuro */
+            font-weight: bold;
+            border-bottom: 3px solid #3498db; /* Línea azul claro debajo */
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        
+        h2 {
+            color: #2980b9; /* Azul medio */
+            font-weight: bold;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+        
+        h3 {
+            color: #16a085; /* Verde esmeralda */
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            text-transform: uppercase; /* Todo en mayúsculas para darle un toque "título" */
+            font-size: 1.1em;
+            letter-spacing: 1px; /* Letras un poco más separadas */
+        }
+
+        code {
+            font-family: monospace;
+            background-color: #f0f0f0;
+            padding: 2px 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Práctica: Documentación de código con DocFX</h1>
+
+        <h2>Objetivo</h2>
+        <p>El objetivo de esta práctica es aprender a documentar un proyecto en C# utilizando comentarios XML y generar documentación automática mediante la herramienta DocFX.</p>
+        <p>Trabajaréis sobre el proyecto de calculadora que desarrollasteis al inicio del curso.</p>
+
+        <h2>Descripción de la práctica</h2>
+        <p>A partir de vuestro proyecto de calculadora, deberéis:</p>
+        <ol>
+            <li>Añadir comentarios XML a los métodos principales de la aplicación.</li>
+            <li>Configurar el proyecto para que genere el archivo de documentación XML.</li>
+            <li>Generar documentación automática utilizando DocFX.</li>
+            <li>Analizar el resultado obtenido.</li>
+        </ol>
+
+        <h2>Tareas a realizar</h2>
+
+        <h3>1. Documentación del código</h3>
+        <p>Añadid comentarios XML (<code>///</code>) a los métodos de vuestra calculadora. Como mínimo, cada método debe incluir:</p>
+        <ul>
+            <li>Descripción de la función (<code>&lt;summary&gt;</code>)</li>
+            <li>Descripción de los parámetros (<code>&lt;param&gt;</code>)</li>
+            <li>Valor de retorno (<code>&lt;returns&gt;</code>)</li>
+        </ul>
+        <p>Se valorará añadir información adicional útil para entender el funcionamiento del código.</p>
+
+        <h3>2. Configuración del proyecto</h3>
+        <p>Modificad el archivo <code>.csproj</code> para habilitar la generación del archivo XML de documentación.</p>
+
+        <h3>3. Generación de documentación con DocFX</h3>
+        <ul>
+            <li>Inicializad DocFX en el proyecto.</li>
+            <li>Generad la documentación de la API.</li>
+            <li>Construid el sitio web de documentación.</li>
+            <li>Ejecutad el servidor local.</li>
+        </ul>
+
+        <h3>4. Análisis del resultado</h3>
+        <p>Una vez generada la documentación, debéis analizar:</p>
+        <ul>
+            <li>Qué información aparece en la documentación.</li>
+            <li>Cómo se reflejan los comentarios XML.</li>
+            <li>Qué partes del código están mejor documentadas y cuáles podrían mejorarse.</li>
+        </ul>
+
+        <h2>Entrega</h2>
+        <p>La entrega debe incluir:</p>
+        <ul>
+            <li>Capturas de la documentación generada (vista web).</li>
+            <li>Fragmentos de código donde se vean los comentarios XML añadidos.</li>
+            <li>Una breve explicación (máximo 1 página) donde analicéis:
+                <ul>
+                    <li>Qué habéis aprendido.</li>
+                    <li>Dificultades encontradas.</li>
+                    <li>Utilidad de este tipo de documentación en proyectos reales.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>Criterios de evaluación</h2>
+        <p>Se valorará:</p>
+        <ul>
+            <li>Correcta documentación del código.</li>
+            <li>Funcionamiento de DocFX.</li>
+            <li>Comprensión del proceso de generación de documentación.</li>
+            <li>Capacidad de análisis del resultado.</li>
+        </ul>
+    </div>
+</body>
+</html>

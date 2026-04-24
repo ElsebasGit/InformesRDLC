@@ -1,0 +1,13 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.dbmdl
+*.jfm
+*.p12
+*.pfx
+*.publishsettings
+*.localdb
+*.mdf
+*.ldf
